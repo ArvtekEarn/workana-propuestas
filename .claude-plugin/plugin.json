@@ -1,0 +1,24 @@
+{
+  "name": "workana-propuestas",
+  "displayName": "Workana Propuestas",
+  "version": "0.1.0",
+  "description": "Bid-or-skip triage for Workana projects and a Spanish or Portuguese proposal, with plan contacts and delay, client record, scam flags and tiered commission maths. Unofficial.",
+  "author": {
+    "name": "ArvtekEarn",
+    "url": "https://github.com/ArvtekEarn"
+  },
+  "homepage": "https://github.com/ArvtekEarn/workana-propuestas",
+  "repository": "https://github.com/ArvtekEarn/workana-propuestas",
+  "license": "MIT",
+  "keywords": [
+    "freelance",
+    "workana",
+    "spanish",
+    "portuguese",
+    "proposals",
+    "latam"
+  ],
+  "skills": [
+    "./skill/"
+  ]
+}

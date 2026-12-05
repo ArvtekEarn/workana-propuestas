@@ -15,7 +15,8 @@ specific first line, is most of the game.
 
 ## Install
 - **Any agent (Claude Code, Cursor, Codex…):** `npx skills add ArvtekEarn/workana-propuestas`
-- **Claude Code:** copy `skill/workana-propuestas/` to `~/.claude/skills/workana-propuestas/`.
+- **Claude Code plugin:** `/plugin install workana-propuestas --marketplace ArvtekEarn/arvtek-skills`
+- **Claude Code (manual):** copy `skill/workana-propuestas/` to `~/.claude/skills/workana-propuestas/`.
 - **Claude.ai / Claude desktop:** zip `skill/workana-propuestas/` and upload it under Settings → Capabilities → Skills.
 - Copy `profile.example.md` to `workana-profile.md` in your working folder and fill it in.
 
