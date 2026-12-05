@@ -17,7 +17,7 @@ specific first line, is most of the game.
 - **Any agent (Claude Code, Cursor, Codex…):** `npx skills add ArvtekEarn/workana-propuestas`
 - **Claude Code plugin:** `/plugin install workana-propuestas --marketplace ArvtekEarn/arvtek-skills`
 - **Claude Code (manual):** copy `skill/workana-propuestas/` to `~/.claude/skills/workana-propuestas/`.
-- **Claude.ai / Claude desktop:** zip `skill/workana-propuestas/` and upload it under Settings → Capabilities → Skills.
+- **Claude.ai (web, desktop app; Free plan too):** download [`workana-propuestas.zip`](https://github.com/ArvtekEarn/workana-propuestas/releases/latest/download/workana-propuestas.zip), then in Claude: Customize → Skills → **+** → Upload a skill. Code execution must be on (Settings → Capabilities). Paste your filled-in profile into the chat, or into a Project's instructions so it stays.
 - Copy `profile.example.md` to `workana-profile.md` in your working folder and fill it in.
 
 Then: « ¿Me postulo a este proyecto de Workana? … » / « Vale a pena mandar proposta nesse projeto? … »
